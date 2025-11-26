@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Expense-Tracker-Sample",
-    "slug": "Expense-Tracker-Sample",
+    "slug": "expense-tracker-sample",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,10 +20,17 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.ashfaqahamed.expensetrackersample"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0bc9335b-aa19-49e1-b5e3-d67597205572"
+      }
+    },
+    "owner": "ashfaqahamed"
   }
 }
